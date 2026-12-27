@@ -1,0 +1,8 @@
+__pycache__/
+orig/
+out/
+mv/
+*.mp4
+*.xdelta
+*.zip
+*.ttf

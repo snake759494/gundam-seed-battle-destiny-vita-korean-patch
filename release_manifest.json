@@ -1,0 +1,457 @@
+{
+ "version": "v1.0",
+ "game": "機動戦士ガンダムSEED BATTLE DESTINY / PCSG00040 / PS Vita 1.01",
+ "xdelta_options": "-e -0 -S none -A",
+ "files": [
+  {
+   "kind": "app",
+   "path": "data/data.apk",
+   "source_size": 431384144,
+   "source_md5": "b1cc47ac174edbfd88384b1cf78e6527",
+   "xdelta_size": 27172622,
+   "xdelta_sha256": "088c467d15f19c76babef1139d17b2785e5c20054b6d91b0b9415ad58182b837",
+   "output_size": 454815232,
+   "output_sha256": "a5242ad00274c10d7af20340219cb64ad87428888486397b5f722d1e14df004e"
+  },
+  {
+   "kind": "app",
+   "path": "data/mission.apk",
+   "source_size": 9999712,
+   "source_md5": "eba9b8bad5867f5ab6a27232fe3c04d1",
+   "xdelta_size": 7298432,
+   "xdelta_sha256": "9025e23eb1f10cd8f65cb737e53e860ad62bd28ab844b28c0a9279c1e18829e6",
+   "output_size": 9999712,
+   "output_sha256": "d68d65e4818eecb5468daf9ee5c04fc5b5c9c95bfe83ae651fd1795b537c0c5e"
+  },
+  {
+   "kind": "app",
+   "path": "data/pack.idx",
+   "source_size": 1532288,
+   "source_md5": "224046da368a27d7f12dbdcf1fd51fd5",
+   "xdelta_size": 18751,
+   "xdelta_sha256": "bfda372870e47c01b890c2fb0664ce78976d8830ff99438fc13bfd0e95251380",
+   "output_size": 1532288,
+   "output_sha256": "e4b01bd6d9fd5447e5c3cfdc3d879713ff9b142c5782ef122f934b1fdde8683d"
+  },
+  {
+   "kind": "app",
+   "path": "eboot.bin",
+   "source_size": 2813392,
+   "source_md5": "314c99307c2071457f3bfad2d7793f82",
+   "xdelta_size": 2795506,
+   "xdelta_sha256": "872322ed980f5b4b535f24bc2e3d80a80839a3347f40ba009ad9331b0959dc7a",
+   "output_size": 2799443,
+   "output_sha256": "a41daeceec76cc3e7b9af1c69877f5c3661985d0167b4f4205e3405399a7d18d"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/changeinfo/changeinfo.xml",
+   "source_size": 385,
+   "source_md5": "b724322d071eca685fdd16366485b916",
+   "xdelta_size": 278,
+   "xdelta_sha256": "e40173fde3ac24f329b0f7f18ec02246860cb4735f3585ffdedfa83dd1a292aa",
+   "output_size": 385,
+   "output_sha256": "a533af33fc9465a18a95f95d36584a02473e398f09c803caa009e933bc7c2408"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/changeinfo/changeinfo_00.xml",
+   "source_size": 385,
+   "source_md5": "b724322d071eca685fdd16366485b916",
+   "xdelta_size": 278,
+   "xdelta_sha256": "e40173fde3ac24f329b0f7f18ec02246860cb4735f3585ffdedfa83dd1a292aa",
+   "output_size": 385,
+   "output_sha256": "a533af33fc9465a18a95f95d36584a02473e398f09c803caa009e933bc7c2408"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/livearea/contents/bg0.png",
+   "source_size": 172999,
+   "source_md5": "fa451fa361c0be1adc9f1eb3c8d6b0f3",
+   "xdelta_size": 162763,
+   "xdelta_sha256": "7bad9c651af90955600af698b9681489d43c889b734bd7587db1b20e0f73e25b",
+   "output_size": 163548,
+   "output_sha256": "3e4f08161635a5f09269383482a5003eab08d4be010972956e8f4715faa3e573"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/livearea/contents/startup.png",
+   "source_size": 13140,
+   "source_md5": "efa91b4008f569193884befeea21ba3d",
+   "xdelta_size": 13401,
+   "xdelta_sha256": "1fd66463e77662908110af3cea28466fda26e813ca429cafe98237634a492555",
+   "output_size": 14193,
+   "output_sha256": "53fefacbb88ba8b760f2ead8cc366f4f6c8c0da1b3b9d7b484fa1ef875a8be99"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/001.png",
+   "source_size": 47777,
+   "source_md5": "1556d3cdc2bb4b4d0948047afffc379a",
+   "xdelta_size": 12554,
+   "xdelta_sha256": "d27e7c7e6130940d719605459c3616ea099da8f08a472e45db9bccc0a74a16f1",
+   "output_size": 13589,
+   "output_sha256": "9ecdafdec4ec142dc4e1f16b9529e7ab629e026c8fda1e300e94ec04645ff2cb"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/002.png",
+   "source_size": 128252,
+   "source_md5": "742039be0099332cd65f83d1132f0fd8",
+   "xdelta_size": 33776,
+   "xdelta_sha256": "99cdbc3dcfb12e9ac8be405cb5d8215a2100062bdd318cc7cc846b64ce84f85f",
+   "output_size": 34178,
+   "output_sha256": "898d34c7e71a659a8a40d90b87804e054e1f81de8076486ec22e2e5f87ee43f0"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/003.png",
+   "source_size": 54920,
+   "source_md5": "edc45128bff1cd0b4348a5bebab3fb4f",
+   "xdelta_size": 26580,
+   "xdelta_sha256": "a5be759c8f93c6e8552c9fe9041cbcda9f585567a7544ac34ebd0ffa9e42d615",
+   "output_size": 26982,
+   "output_sha256": "3f94d32580873101a430f8d9a5663984bdc9012fe7faca66b20daabe4f9e6b1c"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/004.png",
+   "source_size": 141769,
+   "source_md5": "a5fd7ba00ba63322a51d49b7d1c3b2b5",
+   "xdelta_size": 134957,
+   "xdelta_sha256": "07d9c08c9001f05dc48fc6484ba8f9c2a8ed447a60f4e05fd5004d7db02b87e9",
+   "output_size": 135358,
+   "output_sha256": "d9c90e2a64fab2e827a95442c705f4b71e95ec7a650f1403877882faf0cb110f"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/005.png",
+   "source_size": 129911,
+   "source_md5": "64a962f96083b1e81c696bb35e353b98",
+   "xdelta_size": 118387,
+   "xdelta_sha256": "0c317cf5d4d2b55137fb02dc5a4e66c3cde2b9985972697dcb91a222a2e8a112",
+   "output_size": 118788,
+   "output_sha256": "f2ce97a25e5de371742ee793db35f5ce5c406125b2f76832819e7973342f0508"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/006.png",
+   "source_size": 96515,
+   "source_md5": "6b1bb7b29c8400ba54ad23d17b0646db",
+   "xdelta_size": 74818,
+   "xdelta_sha256": "b111e155d9894f8b692587afc58cb29b66b79119ceb7823af5833d69ac4bf65e",
+   "output_size": 75219,
+   "output_sha256": "5c02cea4c5046d380c7cb14f2bc2a47acc41dcf00b795041fd05fae9c646e452"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/007.png",
+   "source_size": 104103,
+   "source_md5": "2bb39d21169084f210072da0a25018b1",
+   "xdelta_size": 86620,
+   "xdelta_sha256": "b2e9f09e286a77a44a76004ebcc030567697c3f514b373ba8ba82abf2e46f42b",
+   "output_size": 87021,
+   "output_sha256": "955e3a114527dd555260a18dd154834cd3bd5eafc0606009579f335aa6b9afbc"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/008.png",
+   "source_size": 102179,
+   "source_md5": "b4cdc5c77a51d1c3ab220690cfb4ae60",
+   "xdelta_size": 81497,
+   "xdelta_sha256": "2832e9e95581a64ee3dc0f45338f09b6bcab3cfb9173511e344ac9d7dc83b068",
+   "output_size": 81898,
+   "output_sha256": "65880502c594ab181b8605b7bcb2f298e9840a3805784ceb117d1b81673ce398"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/009.png",
+   "source_size": 109582,
+   "source_md5": "4170aa4ea440cff6ffe99804d1a6aebf",
+   "xdelta_size": 88420,
+   "xdelta_sha256": "4f9ba9901d5f900cc5e0d5a182b0dbf82d8a1f5957ee04bce1165927efdc6f1e",
+   "output_size": 88821,
+   "output_sha256": "a2f01494a2b965ae88b991c3740e8d3a8475b37fe58da83dde55415654e8ed0a"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/010.png",
+   "source_size": 150529,
+   "source_md5": "2a96f1639c8ffecf64777677adc52941",
+   "xdelta_size": 128093,
+   "xdelta_sha256": "6cd32ae7d42a56cd7148dad828e0e4b8cb815cc2b10a05876303b57bb453449b",
+   "output_size": 128494,
+   "output_sha256": "b2edf5623a37c637e3cd35f792b8a49efdbd888cb95c3805b829df9b02c33cd9"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/011.png",
+   "source_size": 125076,
+   "source_md5": "dc69a749764241bc20e4d0c680c67eb5",
+   "xdelta_size": 113833,
+   "xdelta_sha256": "9f056750b68aa816161c79d2a23da6c9b436ad7a68c4f7086d151f387efa0bab",
+   "output_size": 114234,
+   "output_sha256": "259c2d5c8481e776a79ffa7acfaf74ca731684161301f5fc54a57032e6b86980"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/012.png",
+   "source_size": 148351,
+   "source_md5": "6eb8c3abd070d05993ece3e9e18e0b60",
+   "xdelta_size": 127662,
+   "xdelta_sha256": "ecd8b6e6cd2aa5a0c8deb8b3faec0aba88f88d601429c5e9894fcc60e37b381b",
+   "output_size": 128063,
+   "output_sha256": "8605f9cee04ade10881aeaeaf489cf0ea407e1c0951989a080d1c6c8000c135a"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/013.png",
+   "source_size": 131347,
+   "source_md5": "d971cd463c90ab5b23d21dec1f08b495",
+   "xdelta_size": 122322,
+   "xdelta_sha256": "62b277ef89218f1851f491ea48cf37db7a174048cf203cc6410afdf68f6c69fb",
+   "output_size": 122723,
+   "output_sha256": "c00f5abf2b19459d5bf075f731846a4f1ac9db7fcdac4c67c648085dd53e48bc"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/014.png",
+   "source_size": 143262,
+   "source_md5": "ff45b17da2bfb4125e8f820072a2abef",
+   "xdelta_size": 132588,
+   "xdelta_sha256": "a66aa22fcef1f95b678fee70a737904139a331cea6ae3d09cc79e3ef294e1c26",
+   "output_size": 132989,
+   "output_sha256": "ef219a01d6a68e240140fdba3525b3e09d1e4573eb67910f8c0fbcd52fdd12b4"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/015.png",
+   "source_size": 138874,
+   "source_md5": "02c3b762ecb11bf95a2f4f008460938e",
+   "xdelta_size": 125028,
+   "xdelta_sha256": "9cba55a09bdc5c4c5d5b6584923b12eb83eddd8304dd21819e08c72619014477",
+   "output_size": 125439,
+   "output_sha256": "12f6a3f67142d639d0059c200e116d893c8becc7e7349182752e7dc7ead5c868"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/016.png",
+   "source_size": 141141,
+   "source_md5": "c8a6bfad4ab1011ce12e64a52fb8378b",
+   "xdelta_size": 127768,
+   "xdelta_sha256": "0d13b6302114bc6509e41b0cc2aaaa88451c95510a23bcd2506e48f0da88c480",
+   "output_size": 128169,
+   "output_sha256": "898daacac9d13d4f8086ea7bef694d102476e54e6441501d38300b7054d04f40"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/017.png",
+   "source_size": 125555,
+   "source_md5": "21b4f3d1d39d5273eae0a4a0c484bf49",
+   "xdelta_size": 109169,
+   "xdelta_sha256": "cbbf3fb75dfe6359598105ff3daf259e930d63fce1b69c2c2a9ad308dc1bfd94",
+   "output_size": 109570,
+   "output_sha256": "f84c8288cdfbb35caa81a8bb127102dd484a481f75377ca0a821c7c834a5c799"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/018.png",
+   "source_size": 148255,
+   "source_md5": "e1f38f305dc16582d8a46086d985dfdd",
+   "xdelta_size": 136526,
+   "xdelta_sha256": "0e419ba42593e1ee8004f8d73b134db5d79c52ddf74ccf72e9972cb45ae072d8",
+   "output_size": 136927,
+   "output_sha256": "cfd072bccaab74043a8d04c4e470860ddcb0baae8099d137bf22801cf56a64ed"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/019.png",
+   "source_size": 115467,
+   "source_md5": "93b0d21b0ecba61991f1c93d27685abf",
+   "xdelta_size": 99854,
+   "xdelta_sha256": "6268a1497b4e32483f766cebef14ef6d77958f80ac33870c5f69d8d7ff2ed008",
+   "output_size": 100255,
+   "output_sha256": "ea8ac7a3262a24f4b126b843b4d9aa40384f41de407731476df6080658701fab"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/020.png",
+   "source_size": 133034,
+   "source_md5": "4f49e9bacfd43cfa7ffdc7473813a38a",
+   "xdelta_size": 123182,
+   "xdelta_sha256": "97db190fb4d03528fac55eddca7137c4c8cc01212baabd62a4d76433260d30e6",
+   "output_size": 123583,
+   "output_sha256": "0c0f0ad390f91053450a00dd474a8fb3b62cc3a0641fcc30a42abdaaf4e6ba8a"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/021.png",
+   "source_size": 112681,
+   "source_md5": "f19e66bbb5bab03376d81e62a14ea587",
+   "xdelta_size": 97173,
+   "xdelta_sha256": "5a9308d8377630943e8f78d871c22d8ef5638c501f01c837c022d8aed3dd6585",
+   "output_size": 97574,
+   "output_sha256": "8f2dde13b4b641e0be410d67dac0e6f40b4d98fe8053811d7362d3c348e20288"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/022.png",
+   "source_size": 121783,
+   "source_md5": "9b5a16a6bb8b9798aa9a668e6bf1a072",
+   "xdelta_size": 110971,
+   "xdelta_sha256": "cabdfe608e0b25e98c3b1e2631388e97613579471bbc904a30df46e1af565ae2",
+   "output_size": 111372,
+   "output_sha256": "c6ca47e87b2c8e9f97c5cce5d629d179f349224ea48df95d4db2828c3010ebbc"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/023.png",
+   "source_size": 138959,
+   "source_md5": "ab39e59b95ae813e60ef27567856bf27",
+   "xdelta_size": 126742,
+   "xdelta_sha256": "dc926aa93417efbb67b561fbab89678e82813706d71c3ad0e4554a1117f83aa3",
+   "output_size": 127143,
+   "output_sha256": "560ed6abeb815e9c43f5461f6e04f19e74ca11e7b02d37b314bea5d29ec975f5"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/024.png",
+   "source_size": 95645,
+   "source_md5": "a472c3dbe0cb893e0a1eab2a5903d0c5",
+   "xdelta_size": 80042,
+   "xdelta_sha256": "6c9d5e98f5fd0acb9f016f4e92bd979b7ff02da4618d0d7ff010f7f0d6e1573a",
+   "output_size": 80443,
+   "output_sha256": "e8e57b2cdff2eb875f4af425c3f703253a20109c31adbce7c2d07774782973bd"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/025.png",
+   "source_size": 111077,
+   "source_md5": "ccd39a1ea7080e131fbe0b26eac17230",
+   "xdelta_size": 92246,
+   "xdelta_sha256": "287ac2f93013ead61d02131c67b0f1061d5b3fb6b3ea79f25ef066460e6d0a01",
+   "output_size": 92647,
+   "output_sha256": "1d72fa94acf0c717e48d03cc37703931718cca51bb8e072f45c3bf5459b78a1d"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/026.png",
+   "source_size": 144651,
+   "source_md5": "254b5665d0b64e38ec6b3b06194e9593",
+   "xdelta_size": 137858,
+   "xdelta_sha256": "a98e50fe845078334e1f0b14099665b489574b8aeefce6e955bb7c09ac7c70d2",
+   "output_size": 138259,
+   "output_sha256": "94ac0cd1fa8122810f57c9da8ec25fe45681ed4241c5faed08d4d4449a2b4802"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/027.png",
+   "source_size": 113227,
+   "source_md5": "e2a8be6eaa83a13b960ac936f7086e00",
+   "xdelta_size": 96924,
+   "xdelta_sha256": "9622942502656a309e1164b75c1b12c072fc4eec1f38b5a9dec1dcbfb119f511",
+   "output_size": 97325,
+   "output_sha256": "9e9f85a35e7b294c22e2c943808fd2ad0fbd0be5aeb6068e46c52e362a4c8e3c"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/028.png",
+   "source_size": 145056,
+   "source_md5": "646a75f425d2eedb000038e8519ccb6c",
+   "xdelta_size": 130864,
+   "xdelta_sha256": "85d1a415c0bfaa7e7de8b770238b4aa0497262df7a8fe61d43504dc729062b37",
+   "output_size": 131265,
+   "output_sha256": "6294473273acd7469f913de40626fc1b5e85a35e6ac886f6e33281af0ba3af57"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/029.png",
+   "source_size": 100328,
+   "source_md5": "41b90b11c4ac45486ffcce7d35e34dfd",
+   "xdelta_size": 89991,
+   "xdelta_sha256": "52fd2c3b2c65ca0378e3e74257c32f0bebd35c420f7ce64e4e99eb9a171eb809",
+   "output_size": 90392,
+   "output_sha256": "6041e72475cd181bf4e41ec703a1818dcdbadb05e9d4a4de2e43a905edcf1880"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/030.png",
+   "source_size": 104981,
+   "source_md5": "f810c1e4a4f733e8d0c3ac8ef23ae801",
+   "xdelta_size": 86401,
+   "xdelta_sha256": "4bc33f874e7bbd84cfc344c1f69416f2e251b222b7e2b11837448e4ada0330af",
+   "output_size": 86802,
+   "output_sha256": "e33ca463a733b8c15cfd9bd289f37edf11f5724ffcdc1a8c7365845915fcace3"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/031.png",
+   "source_size": 118489,
+   "source_md5": "fdabc43c86ce6f88e74bacb8794ccbc0",
+   "xdelta_size": 112102,
+   "xdelta_sha256": "a752c968d83d458fc1935281eae61b808960c9d31e14619d9d76c8fdb31a4b0e",
+   "output_size": 112503,
+   "output_sha256": "1676df8bb7866822ad1fcde17347ecc208972fc84577d75f17ed2dee14857e08"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/032.png",
+   "source_size": 124151,
+   "source_md5": "f46a5fd1f92bc449c0fbf4b3fd0286e0",
+   "xdelta_size": 112118,
+   "xdelta_sha256": "3b02f936456f2450dfa7caae3d7cc836197357ff45bd627c37c465bca67184c2",
+   "output_size": 112519,
+   "output_sha256": "dc23db25a097a953605db196d0e36e3a170a166e461fb129cbb30dcf415f1884"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/033.png",
+   "source_size": 130738,
+   "source_md5": "619c667c014bc3ef8adba410fca23c14",
+   "xdelta_size": 113714,
+   "xdelta_sha256": "8ae7246f8a35b58f2bf58636494a3e025eb97da2cd1fa5d4c6dfdb6ab51a9c28",
+   "output_size": 114115,
+   "output_sha256": "666315a4445b7a9f7cd04d6abff10793d2c83b4cd1135e4e11acc7c594a6d2ad"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/034.png",
+   "source_size": 143172,
+   "source_md5": "8e8566fed2b1838bb282b9507211191b",
+   "xdelta_size": 132178,
+   "xdelta_sha256": "40f98160d4d1d61743c8028de137f24558b35803267385478d850403709bf3d2",
+   "output_size": 132579,
+   "output_sha256": "c7cd21b91deb8571da6956922188c94d2776e36c9b49d480efec1a9623994332"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/035.png",
+   "source_size": 115436,
+   "source_md5": "dfc3dbd2797dc8dbce33bb9763b1784b",
+   "xdelta_size": 104441,
+   "xdelta_sha256": "b3a1d6c32fe0faa5f7c91ddf303e0ba8f1a7353e9176c077c314637f2c3e0b4e",
+   "output_size": 104842,
+   "output_sha256": "d4b36f23cacfa2fe7eba3ceba7b9b362c2a0ce24d22a7ee9ad51b1053dff31dd"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/manual/036.png",
+   "source_size": 67339,
+   "source_md5": "ed5b39df4fdba59114ce0763b30ddd55",
+   "xdelta_size": 38322,
+   "xdelta_sha256": "ca32f999387b68c5773e9b2d72fac85ac17994f562a6c400dd84af90d9b6842d",
+   "output_size": 38724,
+   "output_sha256": "9fd807fa459e44f7f316e3d0cc1f8c478633821b4f500b1fe3e6ce00948d47ca"
+  },
+  {
+   "kind": "sys",
+   "path": "sce_sys/pic0.png",
+   "source_size": 250652,
+   "source_md5": "372bd521da2a115879098d3fcd860ab3",
+   "xdelta_size": 237682,
+   "xdelta_sha256": "b890d512a7873cff1f29d1086803504474aea543a2effc66788115d23e8a575a",
+   "output_size": 238467,
+   "output_sha256": "af86476d6f8021228bc84268cc94efe215efbb50a8a08dd6fed508b9fcd7c31b"
+  }
+ ]
+}
